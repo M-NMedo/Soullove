@@ -6,7 +6,7 @@
 
 window.LOVELYY_CONFIG = {
   site: {
-    title: "Lovelyy",
+    title: "mmmm",
     her: "حبيبتي",
     him: "اللي بيحبك",
     // أول يوم ليكم — العداد بيحسب منه (سنة-شهر-يوم)
